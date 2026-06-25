@@ -13,7 +13,7 @@ Test repo for OSCE training!
 Ordered lists
 1. Cats
 2. Ice cream
-3. bLUE SKIES
+3. Blue skies
 
 Unordered list
 - This
